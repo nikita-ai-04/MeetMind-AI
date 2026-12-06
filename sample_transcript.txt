@@ -1,0 +1,12 @@
+Meeting: Product Launch Planning
+Date: 2026-12-05
+
+Ava: We need the updated landing page ready before the launch.
+Ben: I will send the revised landing page copy by Monday.
+Ava: Priya, can you review the copy once Ben shares it?
+Priya: Yes, I will review it by Tuesday afternoon.
+Ben: The product screenshots are still missing.
+Ava: We should have those before the announcement. I can coordinate with design.
+Priya: I will check the analytics events and share any gaps by Wednesday.
+Ava: Decision: we will keep the launch date as December 12, provided the screenshots are ready.
+Ben: The legal review may block the announcement if it is not completed.

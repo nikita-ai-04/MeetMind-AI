@@ -1,0 +1,47 @@
+
+[
+  {
+    "id": "BM001",
+    "meeting_title": "Explicit Commitment Test",
+    "transcript": "Priya: I will prepare the client proposal by Wednesday.\nAlex: I will complete the deployment checklist before Monday.",
+    "expected_actions": [
+      {
+        "action": "Prepare the client proposal",
+        "owner": "Priya",
+        "deadline": "Wednesday",
+        "commitment_type": "explicit"
+      },
+      {
+        "action": "Complete the deployment checklist",
+        "owner": "Alex",
+        "deadline": "Monday",
+        "commitment_type": "explicit"
+      }
+    ]
+  },
+  {
+    "id": "BM002",
+    "meeting_title": "Implicit Commitment Test",
+    "transcript": "Priya: Leave the database testing to me.\nAlex: Count on me to prepare the presentation.",
+    "expected_actions": [
+      {
+        "action": "Handle the database testing",
+        "owner": "Priya",
+        "deadline": null,
+        "commitment_type": "implicit"
+      },
+      {
+        "action": "Prepare the presentation",
+        "owner": "Alex",
+        "deadline": null,
+        "commitment_type": "implicit"
+      }
+    ]
+  },
+  {
+    "id": "BM003",
+    "meeting_title": "False Positive Test",
+    "transcript": "Rahul: Someone should update the documentation.\nAva: We need to improve the dashboard.\nPriya: That is a good idea.",
+    "expected_actions": []
+  }
+]
