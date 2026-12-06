@@ -35,7 +35,22 @@ The goal is simple: **turn meeting conversations into accountable execution.**
 
 ## Application Screenshots
 
-Screenshots of the dashboard, transcript upload workflow, and action item review interface will be added here.
+### Dashboard
+![MeetMind AI Dashboard](docs/screenshots/dashboard.png)
+
+### Meetings
+![Meetings](docs/screenshots/meetings.png)
+
+### Action Items
+![Action Items](docs/screenshots/action%20items.png)
+
+### Analytics
+![Analytics Dashboard](docs/screenshots/analytics.png)
+
+### Review Queue
+![Review Queue 1](docs/screenshots/review%20queue1.png)
+
+![Review Queue 2](docs/screenshots/review%20queue2.png)
 
 ## System Architecture
 
